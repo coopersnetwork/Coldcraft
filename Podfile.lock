@@ -1,0 +1,35 @@
+PODS:
+  - GoogleMaps (2.1.1):
+    - GoogleMaps/Maps (= 2.1.1)
+  - GoogleMaps/Base (2.1.1)
+  - GoogleMaps/Maps (2.1.1):
+    - GoogleMaps/Base
+  - GooglePlacePicker (2.1.1):
+    - GoogleMaps (= 2.1.1)
+    - GooglePlaces (= 2.1.1)
+  - GooglePlaces (2.1.1):
+    - GoogleMaps/Base (= 2.1.1)
+  - Stripe (19.2.0)
+
+DEPENDENCIES:
+  - GoogleMaps
+  - GooglePlacePicker
+  - GooglePlaces
+  - Stripe
+
+SPEC REPOS:
+  trunk:
+    - GoogleMaps
+    - GooglePlacePicker
+    - GooglePlaces
+    - Stripe
+
+SPEC CHECKSUMS:
+  GoogleMaps: a5b5bbe47734e2443bde781a6aa64e69fdb6d785
+  GooglePlacePicker: 68db4ae4597ce593cda93f6fb3b02c0df9293762
+  GooglePlaces: 35636d86e5020cba3856eb988c09a5491de0a65a
+  Stripe: d481c2dab9a892fd923f097f854661217f70dc7f
+
+PODFILE CHECKSUM: 4a2f84271019008d7c5a69ac44ba7f53beec538a
+
+COCOAPODS: 1.8.4
